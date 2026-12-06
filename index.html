@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Arquivo das Rainhas de Mewni</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <div class="area_topo">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#secao_introducao">INÍCIO</a></li>
+                    <li><a href="#secao_arquivos">RAINHAS</a></li>
+                    <li><a href="#secao_signo">SIGNO</a></li>
+                    <li><a href="#secao_rodape">RODAPÉ</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <div class="area_introducao" id="secao_introducao">
+        <main>
+            <h1>O Arquivo das Rainhas de Mewni</h1>
+            <div id="faixa_introducao"></div>
+        </main>
+    </div>
+    <div id="faixa_divisao1"></div>
+    <div class="area_arquivos" id="secao_arquivos">
+        <section>
+            <h2>Arquivos das Rainhas de Mewni</h2>
+            <a href="rainhas_mewni/rainha_modelo.html">
+                <img src="..." alt="Imagem da Rainha" />
+                <p>Nome da Rainha</p>
+            </a>
+        </section>
+    </div>
+    <div id="faixa_divisao2"></div>
+    <div class="area_signo" id="secao_signo">
+        <section>
+            <h2>Qual seu Signo de Auréola?</h2>
+            <form id="formSigno" action="#" method="post">
+                <label for="opcaoSigno">Qual seu Signo de Auréola?</label>
+                <select id="opcaoSigno" name="opcaoSigno" required>
+                    <option value="" disabled selected>Escolha</option>
+                    <option value="porcabrito">Porcabrito</option>
+                    <option value="bicho_da_seda">Bicho-da-seda</option>
+                    <option value="girino">Girino</option>
+                    <option value="unicorno_guerreiro">Unicórnio Guerreiro</option>
+                    <option value="demônio">Demônio</option>
+                    <option value="hidra">Hidra</option>
+                    <option value="espiraculo">Espiráculo</option>
+                    <option value="leao_drag">Leão-dragão</option>
+                    <option value="cabeça_ponei">Cabeça Pônei</option>
+                    <option value="fada">Fada</option>
+                    <option value="narval">Narval</option>
+                    <option value="cavalo_morto">Cavalo Morto</option>
+                    <option value="lesma_do_pantano">Lesma do Pântano</option>
+                </select>
+                <p id="erroSigno"></p>
+
+                <label for="notaSigno">Comentário</label>
+                <textarea id="notaSigno" name="notaSigno"></textarea>
+                <p id="erroNota"></p>
+
+                <p>Se identificou? (S/N)</p>
+                <label><input type="radio" id="identSim" name="identificou" value="S"> Sim</label>
+                <label><input type="radio" id="identNao" name="identificou" value="N"> Não</label>
+                <p id="erroFeedback"></p>
+
+                <a href="COLOCAR PARTE DA CELENA AQUI" id="linkDescobrir">DESCUBRA AQUI</a>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+                <p id="mensagemSucesso"></p>
+            </form>
+        </section>
+    </div>
+
+    <div class="area_rodape" id="secao_rodape">
+        <footer>
+            <p>
+                Conteúdo baseado na série Star vs. as Forças do Mal e no livro oficial
+                The Magic Book of Spells (Nefcy; Benson, Disney Press).
+                Star vs. as Forças do Mal e elementos associados pertencem à Disney.
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

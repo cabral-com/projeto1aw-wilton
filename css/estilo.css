@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: #E7DD6A;
+    color: #111111;
+}
+
+.area_topo,
+.area_topo_rainha {
+    background-color: #A0CB75;
+    padding: 12px;
+}
+
+#faixa_introducao {
+    background-color: #E36D9B;
+    height: 24px;
+}
+
+#faixa_divisao1,
+#faixa_divisao2 {
+    background-color: #A0CB75;
+    height: 36px;
+}
+
+.area_rodape,
+.area_rainha_rodape {
+    background-color: #2B4789;
+    color: #FFFFFF;
+    padding: 16px;
+}
