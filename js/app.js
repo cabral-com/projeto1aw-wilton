@@ -54,4 +54,31 @@ if (formSigno) {
     });
 }
 
-// Adicionar as demais interações pedidas no trabalho
+// Abre/fecha por classe e fecha ao clicar fora
+const btnMenu = document.getElementById("btn_menu");
+const menuOpcoes = document.getElementById("menu_opcoes");
+
+if (btnMenu && menuOpcoes) {
+    btnMenu.addEventListener("click", function (evento) {
+        evento.stopPropagation();
+        menuOpcoes.classList.toggle("menu_aberto");
+    });
+
+    document.addEventListener("click", function (evento) {
+        if (!menuOpcoes.contains(evento.target) && evento.target !== btnMenu) {
+            menuOpcoes.classList.remove("menu_aberto");
+        }
+    });
+}
+
+// Botão de destacar seção nas páginas de rainha
+const btnAnimar = document.getElementById("btn-animar");
+
+if (btnAnimar) {
+    btnAnimar.addEventListener("click", function () {
+        const secaoDetalhes = document.querySelector(".area_rainha_detalhes");
+        if (secaoDetalhes) {
+            secaoDetalhes.classList.toggle("secao_destacada");
+        }
+    });
+}

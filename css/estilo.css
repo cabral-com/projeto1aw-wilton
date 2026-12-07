@@ -11,15 +11,47 @@ body {
     padding: 12px;
 }
 
+.area_introducao {
+    text-align: center;
+    padding: 36px 16px;
+}
+
+.area_introducao h1 {
+    margin: 0 auto 20px auto;
+}
+
 #faixa_introducao {
     background-color: #E36D9B;
     height: 24px;
+    width: 70%;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 6px;
+    transition: transform 0.35s ease, background-color 0.35s ease;
 }
 
 #faixa_divisao1,
 #faixa_divisao2 {
     background-color: #A0CB75;
     height: 36px;
+    transition: transform 0.35s ease, background-color 0.35s ease;
+}
+
+#faixa_introducao:hover,
+#faixa_divisao1:hover,
+#faixa_divisao2:hover {
+    background-color: #E36D9B;
+    transform: translateX(12px);
+    animation: faixa_balanco 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes faixa_balanco {
+    from {
+        transform: translateX(-8px);
+    }
+    to {
+        transform: translateX(8px);
+    }
 }
 
 .area_rodape,
@@ -27,4 +59,220 @@ body {
     background-color: #2B4789;
     color: #FFFFFF;
     padding: 16px;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: #111111;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background-color: #E36D9B;
+    color: #FFFFFF;
+}
+
+#btn_menu,
+#btn-animar,
+button[type="submit"],
+button[type="reset"],
+#linkDescobrir {
+    background-color: #10B183;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+#btn_menu:hover,
+#btn-animar:hover,
+button[type="submit"]:hover,
+#linkDescobrir:hover {
+    background-color: #E36D9B;
+    transform: translateY(-2px);
+}
+
+button[type="reset"] {
+    background-color: #2B4789;
+}
+
+button[type="reset"]:hover {
+    background-color: #E36D9B;
+}
+
+.pagina_rainha #menu_opcoes {
+    display: none;
+    margin-top: 8px;
+}
+
+.pagina_rainha #menu_opcoes.menu_aberto {
+    display: block;
+}
+
+#secao_arquivos section {
+    padding: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+#secao_arquivos h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+#secao_arquivos a {
+    background-color: #A0CB75;
+    border: 2px solid #2B4789;
+    border-radius: 8px;
+    padding: 10px;
+    color: #111111;
+    text-align: center;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+#secao_arquivos a:hover {
+    background-color: #E36D9B;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+#secao_arquivos img {
+    width: 100%;
+    height: 180px;
+    border-radius: 6px;
+}
+
+.area_rainha_cabecalho,
+.area_rainha_detalhes,
+.area_signo section {
+    padding: 16px;
+    margin: 12px;
+    border-radius: 8px;
+    background-color: #A0CB75;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.secao_destacada {
+    background-color: #E36D9B;
+    color: #FFFFFF;
+    transform: scale(1.01);
+}
+
+#cabecalho_rainha_skywynne,
+#detalhes_rainha_skywynne {
+    background-color: #2B4789;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_jushtin,
+#detalhes_rainha_jushtin {
+    background-color: #10B183;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_solaria,
+#detalhes_rainha_solaria {
+    background-color: #E36D9B;
+    color: #111111;
+}
+
+#cabecalho_rainha_eclipsa,
+#detalhes_rainha_eclipsa {
+    background-color: #2B4789;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_festivia,
+#detalhes_rainha_festivia {
+    background-color: #E36D9B;
+    color: #111111;
+}
+
+#cabecalho_rainha_dirhhenia,
+#detalhes_rainha_dirhhenia {
+    background-color: #10B183;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_crescenta,
+#detalhes_rainha_crescenta {
+    background-color: #A0CB75;
+    color: #111111;
+}
+
+#cabecalho_rainha_rhina,
+#detalhes_rainha_rhina {
+    background-color: #E36D9B;
+    color: #111111;
+}
+
+#cabecalho_rainha_celena,
+#detalhes_rainha_celena {
+    background-color: #2B4789;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_estrella,
+#detalhes_rainha_estrella {
+    background-color: #10B183;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_cometa,
+#detalhes_rainha_cometa {
+    background-color: #A0CB75;
+    color: #111111;
+}
+
+#cabecalho_rainha_lua,
+#detalhes_rainha_lua {
+    background-color: #2B4789;
+    color: #FFFFFF;
+}
+
+#cabecalho_rainha_star,
+#detalhes_rainha_star {
+    background-color: #E36D9B;
+    color: #111111;
+}
+
+@media (max-width: 768px) {
+    #secao_arquivos section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    #secao_arquivos section {
+        grid-template-columns: 1fr;
+    }
+
+    .area_introducao {
+        padding: 24px 12px;
+    }
+
+    #faixa_introducao {
+        width: 90%;
+    }
+
+    header, nav, ul {
+        flex-direction: column;
+        gap: 6px;
+    }
 }
